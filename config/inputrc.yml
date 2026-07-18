@@ -1,0 +1,25 @@
+# Reference copy of the settings shipped in .inputrc.
+# The installer copies .inputrc directly; this file documents intent.
+
+settings:
+  editing-mode: emacs
+  completion-ignore-case: "on"
+  completion-map-case: "on"
+  show-all-if-ambiguous: "on"
+  bell-style: none
+  history-size: 20000
+  enable-bracketed-paste: "on"
+
+bindings:
+  history-search-backward: '"\\e[A"'
+  history-search-forward: '"\\e[B"'
+  reverse-search-history: '"\\C-r"'
+  forward-search-history: '"\\C-s"'
+  clear-screen: '"\\C-l"'
+  unix-word-rubout: '"\\C-w"'
+
+targets:
+  inputrc: .inputrc
+  installer: install.sh
+  checker: scripts/check.sh
+  tests: tests/test_inputrc.sh
