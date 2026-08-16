@@ -41,6 +41,7 @@ bind -f ~/.inputrc
 - macOS ships bash 3.2, so bracketed paste and colored completion may be ignored.
 - `$include /etc/inputrc` is skipped when that file is missing.
 - Only the emacs keymap is configured; vi mode users should not install this.
+- Other tools that write `~/.inputrc` will overwrite these bindings.
 
 ## Tests
 
